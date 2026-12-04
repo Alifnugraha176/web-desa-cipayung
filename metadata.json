@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Informasi Kelurahan Cipayung",
+  "description": "Portal Resmi Sistem Informasi Pemerintahan dan Pelayanan Publik Kelurahan Cipayung, Kecamatan Ciputat, Kota Tangerang Selatan, Provinsi Banten.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
